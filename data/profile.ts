@@ -1,6 +1,6 @@
 export const profile = {
-  name: "あなたの名前",
-  role: "Webエンジニアを目指す学生",
+  name: "冨田風冴",
+  role: "ITプログラマー",
   introduction:
     "HTML、CSS、JavaScript、Reactを学びながら、使う人に伝わるWebサイトを制作しています。",
   location: "京都",
