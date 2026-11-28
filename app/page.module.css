@@ -17,6 +17,7 @@
 }
 
 .introduction {
+  line-height: 2.2;
   max-width: 40rem;
   margin: 1rem 0 0;
   color: var(--color-muted);
